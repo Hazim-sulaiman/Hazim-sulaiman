@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="300" viewBox="0 0 1200 300">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#0f2a3d"/>
+      <stop offset="1" stop-color="#0b3b39"/>
+    </linearGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2dd4bf"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="300" fill="url(#bg)"/>
+  <g opacity="0.16" fill="#38bdf8">
+    <rect x="880" y="170" width="34" height="90" rx="4"/>
+    <rect x="930" y="130" width="34" height="130" rx="4"/>
+    <rect x="980" y="90" width="34" height="170" rx="4"/>
+    <rect x="1030" y="55" width="34" height="205" rx="4"/>
+    <rect x="1080" y="110" width="34" height="150" rx="4"/>
+  </g>
+  <polyline points="860,190 940,150 1010,110 1080,80 1140,60" fill="none" stroke="#2dd4bf" stroke-width="4" opacity="0.55" stroke-linecap="round"/>
+  <circle cx="1140" cy="60" r="7" fill="#2dd4bf" opacity="0.8"/>
+  <text x="70" y="118" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="58" font-weight="700" fill="#f8fafc">Hazim Sulaiman</text>
+  <rect x="73" y="140" width="120" height="5" rx="2.5" fill="url(#accent)"/>
+  <text x="70" y="190" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="30" font-weight="600" fill="#7dd3fc">Data Analyst</text>
+  <text x="70" y="232" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="21" fill="#cbd5e1">Turning messy data into clear, decision-ready insights</text>
+  <text x="70" y="264" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="17" fill="#94a3b8">Python · SQL · pandas · Data Visualization · Bahrain</text>
+</svg>
