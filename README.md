@@ -42,8 +42,8 @@ helping organizations make better decisions through data.
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Hazim-sulaiman&show_icons=true&theme=tokyonight&hide_border=true" alt="Hazim's GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hazim-sulaiman&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Hazim-sulaiman&show_icons=true&hide_rank=true&theme=tokyonight&hide_border=true" alt="Hazim's GitHub stats" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hazim-sulaiman&layout=compact&hide=html,css&theme=tokyonight&hide_border=true" alt="Most used languages" height="165"/>
 
 </div>
 
