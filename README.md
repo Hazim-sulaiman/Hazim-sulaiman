@@ -40,6 +40,7 @@ helping organizations make better decisions through data.
 | 🏥 [**Hospital Data Warehouse**](https://github.com/Hazim-sulaiman/hospital-data-warehouse) | Data-warehouse modelling and pipeline work on hospital data. |
 | 🍽️ [**Food Inspection Pipeline**](https://github.com/Hazim-sulaiman/food-inspection-pipeline) | Python ETL pipeline that cleans restaurant health-inspection data, generates a data-quality report, loads PostgreSQL, and serves Plotly charts plus a Dash dashboard. |
 | 🐜 [**Pest Control System**](https://github.com/Hazim-sulaiman/Pest-control-system) | Full-stack public-health pest-control complaint tracking system (Fastify + React/Vite monorepo). |
+| 🛍️ [**Olist E-Commerce SQL EDA**](https://github.com/Hazim-sulaiman/olist-sql-eda) | SQL exploratory analysis of ~100k real Brazilian marketplace orders across 8 tables — sales, RFM/cohorts, delivery vs reviews, payment reconciliation (DuckDB, 32 queries). |
 
 ## GitHub stats
 
