@@ -35,8 +35,8 @@ helping organizations make better decisions through data.
 | 🌬️ [**U.S. Wind Energy Investment Screening**](https://github.com/Hazim-sulaiman/us-wind-energy-investment-screening) | Investor screening of 70,808 U.S. turbines through 2021 — state/manufacturer concentration and repowering exposure. Caught a biased "cleaned" file that silently dropped 8.94% of records and rebuilt the analysis from the raw register. |
 | 🍽️ [**NYC Restaurant Inspections**](https://github.com/Hazim-sulaiman/nyc-restaurant-inspections) | Analysis of New York City restaurant health inspections, 2017–2020. |
 | 🏥 [**Hospital Data Warehouse**](https://github.com/Hazim-sulaiman/hospital-data-warehouse) | Data-warehouse modelling and pipeline work on hospital data. |
-| 🛒 [**ClassicModels Sales Analysis**](https://github.com/Hazim-sulaiman/classicmodels-sales-analysis) | Sales analysis on the ClassicModels dataset — customers, products, and revenue patterns. |
-| 📺 [**YouTube Trending Video Analysis**](https://github.com/Hazim-sulaiman/YouTube_trending_video_analysis) | Exploratory analysis of trending YouTube videos. |
+| 🍽️ [**Food Inspection Pipeline**](https://github.com/Hazim-sulaiman/food-inspection-pipeline) | Python ETL pipeline that cleans restaurant health-inspection data, generates a data-quality report, loads PostgreSQL, and serves Plotly charts plus a Dash dashboard. |
+| 🐜 [**Pest Control System**](https://github.com/Hazim-sulaiman/Pest-control-system) | Full-stack public-health pest-control complaint tracking system (Fastify + React/Vite monorepo). |
 
 ## GitHub stats
 
